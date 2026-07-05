@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ducky icon">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#a9efff"/>
+      <stop offset="1" stop-color="#44c7f1"/>
+    </linearGradient>
+    <linearGradient id="duck" x1="130" x2="380" y1="120" y2="390">
+      <stop offset="0" stop-color="#fff68f"/>
+      <stop offset="0.55" stop-color="#ffd83f"/>
+      <stop offset="1" stop-color="#f4a800"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <ellipse cx="254" cy="356" rx="184" ry="54" fill="#199bc2" opacity=".35"/>
+  <ellipse cx="246" cy="306" rx="146" ry="92" fill="url(#duck)"/>
+  <circle cx="322" cy="214" r="74" fill="#ffdc44"/>
+  <ellipse cx="389" cy="229" rx="54" ry="29" fill="#ff8b26"/>
+  <circle cx="344" cy="194" r="10" fill="#153047"/>
+  <circle cx="348" cy="190" r="3" fill="white"/>
+  <ellipse cx="194" cy="300" rx="58" ry="32" fill="#f5be13" transform="rotate(-22 194 300)"/>
+  <path d="M150 365c62 28 166 30 241 0" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" opacity=".55"/>
+</svg>

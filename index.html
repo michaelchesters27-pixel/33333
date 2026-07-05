@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#8fe7ff" />
+  <meta name="description" content="Ducky's Garden Pond Adventure - a gentle egg hunt game for little players." />
+  <title>Ducky's Garden Pond Adventure</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/ducky-icon.svg" />
+  <link rel="apple-touch-icon" href="assets/ducky-icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <canvas id="gameCanvas" aria-label="Ducky garden pond egg hunt game"></canvas>
+
+    <section id="startScreen" class="screen start-screen" aria-live="polite">
+      <div class="start-card">
+        <div class="brand-row">
+          <div class="ducky-badge" aria-hidden="true">🦆</div>
+          <div>
+            <p class="eyebrow">Ducky's</p>
+            <h1>Garden Pond Adventure</h1>
+          </div>
+        </div>
+        <p class="intro-copy">Drag Ducky through the pond, find one egg at a time, then bring it back to the basket.</p>
+        <button id="startButton" class="primary-button">Start Ducky's Game</button>
+        <p class="tiny-note">Gentle music starts after you press start. Works best on phone or tablet.</p>
+      </div>
+    </section>
+
+    <section id="levelCompleteScreen" class="screen hidden" aria-live="polite">
+      <div class="start-card celebration-card">
+        <div class="big-duck">🦆✨</div>
+        <h2 id="levelCompleteTitle">Well done Ducky!</h2>
+        <p id="levelCompleteCopy">You filled the basket.</p>
+        <button id="nextLevelButton" class="primary-button">Next Garden</button>
+      </div>
+    </section>
+
+    <div id="hud" class="hud hidden">
+      <div class="hud-panel">
+        <span class="hud-label">Level</span>
+        <strong id="levelText">1</strong>
+      </div>
+      <div class="hud-panel message-panel">
+        <strong id="messageText">Find an egg Ducky!</strong>
+      </div>
+      <div class="hud-panel">
+        <span class="hud-label">Basket</span>
+        <strong id="scoreText">0/3</strong>
+      </div>
+    </div>
+
+    <div id="controls" class="controls hidden">
+      <button id="musicButton" class="chip-button" aria-pressed="true">Music On</button>
+      <button id="pauseButton" class="chip-button" aria-pressed="false">Pause</button>
+      <button id="restartButton" class="chip-button">Restart</button>
+    </div>
+
+    <div id="pauseOverlay" class="screen hidden" aria-live="polite">
+      <div class="start-card pause-card">
+        <div class="big-duck">🦆</div>
+        <h2>Game paused</h2>
+        <p>Ducky is having a tiny rest.</p>
+        <button id="resumeButton" class="primary-button">Carry On</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

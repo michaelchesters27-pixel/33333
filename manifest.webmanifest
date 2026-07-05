@@ -1,0 +1,19 @@
+{
+  "name": "Ducky's Garden Pond Adventure",
+  "short_name": "Ducky",
+  "description": "A gentle garden pond egg hunt game for little players.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#a9efff",
+  "theme_color": "#8fe7ff",
+  "icons": [
+    {
+      "src": "assets/ducky-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
